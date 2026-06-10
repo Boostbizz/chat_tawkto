@@ -1,0 +1,14 @@
+{
+  "name": "tawk-clone",
+  "version": "1.0.0",
+  "description": "Tawk.to-style live chat (visitor widget + agent dashboard)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
